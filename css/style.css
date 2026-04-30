@@ -3,3 +3,25 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    font-family: "Lexend Giga", sans-serif;
+    background-color: rgb(252, 136, 136);
+}
+
+/* header */
+
+.main-header {
+    background-color: white;
+    padding: 14px 24px;
+}
+
+.logo {
+    width: 100px;
+    vertical-align: middle;
+}
+
+.header-title {
+    display: inline-block;
+    font-weight: bold;
+}
