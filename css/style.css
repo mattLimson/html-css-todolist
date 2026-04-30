@@ -59,3 +59,71 @@ body {
     color:rgb(255, 97, 97);
     border: 1px solid rgb(255, 97, 97);
 }
+
+/* task container*/
+
+.task-container {
+    padding: 30px 20px;
+}
+
+.task {
+    margin-top: 10px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+.flag {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    border: 2px solid;
+    border-radius: 50%;
+    line-height: 25px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 12px;
+}
+
+.check {
+    border-color: green;
+    color: green;
+}
+
+.cross {
+    border-color: red;
+    color: red;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px;
+    color: white;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.editorial {
+    background-color: rgb(61, 61, 255);
+}
+
+.goals {
+    background-color: blueviolet;
+}
+
+.recruiting {
+    background-color: rgb(0, 128, 100);
+}
+
+.mobile {
+    background-color: orange;
+}
+
+.website {
+    background-color: rgb(238, 95, 214);
+}
+
+.sales {
+    background-color: rgb(43, 201, 43);
+}
